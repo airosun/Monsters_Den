@@ -1,0 +1,18 @@
+[
+  { "key": "phoenix", "name": "Phoenix", "type": "Fire", "atk": 3, "hp": 5, "spd": 3, "icon": "🔥", "role": "Comeback", "effect": "The first time it's defeated, it returns at 2 HP. It only counts as a KO the second time." },
+  { "key": "salamander", "name": "Salamander", "type": "Fire", "atk": 4, "hp": 4, "spd": 3, "icon": "🦎", "role": "Chip damage", "effect": "Its hits Burn the target, which takes 1 damage at the next cleanup." },
+  { "key": "hydra", "name": "Hydra", "type": "Water", "atk": 2, "hp": 8, "spd": 1, "icon": "🐍", "role": "Scaling tank", "effect": "Gains +1 ATK each clash it survives (max +3)." },
+  { "key": "kraken", "name": "Kraken", "type": "Water", "atk": 5, "hp": 7, "spd": 1, "icon": "🐙", "role": "Heavy hitter", "effect": "While it's in play, the opponent's abilities cost +1 energy." },
+  { "key": "golem", "name": "Golem", "type": "Earth", "atk": 2, "hp": 9, "spd": 1, "icon": "🗿", "role": "Wall", "effect": "Immune to debuffs." },
+  { "key": "minotaur", "name": "Minotaur", "type": "Earth", "atk": 5, "hp": 6, "spd": 2, "icon": "🐂", "role": "Predictable power", "effect": "Can't be picked two rounds in a row." },
+  { "key": "griffin", "name": "Griffin", "type": "Sky", "atk": 3, "hp": 4, "spd": 5, "icon": "🦅", "role": "Tempo", "effect": "If it hits first and survives, gain +1 energy." },
+  { "key": "wendigo", "name": "Wendigo", "type": "Sky", "atk": 3, "hp": 6, "spd": 3, "icon": "🦌", "role": "Late game", "effect": "+1 ATK for each of your monsters that has been defeated." },
+  { "key": "nymph", "name": "Nymph", "type": "Light", "atk": 1, "hp": 5, "spd": 3, "icon": "🧚", "role": "Support", "effect": "After the clash, heal 2 HP on one of your benched monsters." },
+  { "key": "unicorn", "name": "Unicorn", "type": "Light", "atk": 2, "hp": 6, "spd": 3, "icon": "🦄", "role": "Cleanser", "effect": "When revealed, it removes all debuffs from itself and heals 2 HP." },
+  { "key": "cerberus", "name": "Cerberus", "type": "Dark", "atk": 2, "hp": 6, "spd": 2, "icon": "🐕", "role": "Multi-hit", "effect": "Hits twice each clash." },
+  { "key": "basilisk", "name": "Basilisk", "type": "Dark", "atk": 4, "hp": 5, "spd": 2, "icon": "👁️", "role": "Disruptor", "effect": "Any monster it damages gets -1 SPD for the rest of the match." },
+  { "key": "kitsune", "name": "Kitsune", "type": "Spirit", "atk": 3, "hp": 5, "spd": 4, "icon": "🦊", "role": "Mind games", "effect": "Once per game, after the reveal, swap it for another of your monsters (free action on your turn)." },
+  { "key": "banshee", "name": "Banshee", "type": "Spirit", "atk": 2, "hp": 4, "spd": 4, "icon": "👻", "role": "Energy denial", "effect": "When revealed, the opponent loses 1 banked energy." },
+  { "key": "jormungandr", "name": "Jörmungandr", "type": "Cosmic", "atk": 4, "hp": 7, "spd": 1, "icon": "🐉", "role": "Juggernaut", "effect": "Takes 1 less damage from each hit." },
+  { "key": "sphinx", "name": "Sphinx", "type": "Cosmic", "atk": 3, "hp": 5, "spd": 3, "icon": "🦁", "role": "Information", "effect": "When revealed, you see the opponent's hand for this round." }
+]

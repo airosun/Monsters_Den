@@ -1,0 +1,17 @@
+[
+  { "key": "sharpen", "name": "Sharpen", "kind": "Buff", "cost": 1, "copies": 3, "target": "none", "text": "+2 ATK this round." },
+  { "key": "haste", "name": "Haste", "kind": "Buff", "cost": 1, "copies": 3, "target": "none", "text": "+2 SPD this round." },
+  { "key": "ironhide", "name": "Iron Hide", "kind": "Buff", "cost": 2, "copies": 3, "target": "none", "text": "+3 HP shield. Absorbs damage first and disappears at cleanup." },
+  { "key": "mend", "name": "Mend", "kind": "Buff", "cost": 2, "copies": 2, "target": "ally", "text": "Heal 3 HP on any of your monsters, active or benched." },
+  { "key": "frenzy", "name": "Frenzy", "kind": "Buff", "cost": 3, "copies": 2, "target": "none", "text": "+4 ATK. Your monster takes 2 damage after the clash." },
+  { "key": "slow", "name": "Slow", "kind": "Debuff", "cost": 1, "copies": 3, "target": "none", "text": "Enemy monster -3 SPD this round." },
+  { "key": "weaken", "name": "Weaken", "kind": "Debuff", "cost": 2, "copies": 3, "target": "none", "text": "Enemy monster -2 ATK this round." },
+  { "key": "expose", "name": "Expose", "kind": "Debuff", "cost": 2, "copies": 2, "target": "none", "text": "Enemy monster takes +2 damage from each hit this round." },
+  { "key": "curse", "name": "Curse", "kind": "Debuff", "cost": 3, "copies": 2, "target": "none", "text": "Enemy monster takes 1 damage at each of the next 3 cleanups, even if benched." },
+  { "key": "silence", "name": "Silence", "kind": "Trick", "cost": 2, "copies": 2, "target": "none", "text": "Cancel the enemy monster's effect this round." },
+  { "key": "siphon", "name": "Siphon", "kind": "Trick", "cost": 2, "copies": 1, "target": "none", "text": "Take 2 banked energy from the opponent (bank cap still applies)." },
+  { "key": "retreat", "name": "Retreat", "kind": "Trick", "cost": 3, "copies": 1, "target": "bench", "text": "Swap your monster for another non-defeated monster before the clash." },
+  { "key": "counterspell", "name": "Counterspell", "kind": "Trick", "cost": 4, "copies": 1, "target": "none", "text": "Cancel the last ability your opponent played. They don't get the energy back." },
+  { "key": "storm", "name": "Storm", "kind": "Lingering", "cost": 4, "copies": 1, "target": "none", "text": "For the next 2 clashes, both active monsters take 1 damage before hits." },
+  { "key": "sanctuary", "name": "Sanctuary", "kind": "Lingering", "cost": 5, "copies": 1, "target": "none", "text": "For the next 3 cleanups, each of your monsters heals 1 HP." }
+]
